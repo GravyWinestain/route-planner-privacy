@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- artifacts/pages/privacy/index.html
+     Privacy policy for Route Planner, published on GitHub Pages so Play Console has
+     a stable public URL to check. Content describes the app as shipped: local
+     encrypted storage, and only the third-party lookups listed below. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Route Planner</title>
+<style>
+  :root {
+    --purple: #791B73;
+    --purple-dark: #5E155A;
+    --ink: #231F23;
+    --muted: #5C5560;
+    --pale: #F8F4F8;
+    --border: #DCCFDB;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--pale);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  header {
+    background: var(--purple-dark);
+    color: #fff;
+    padding: 28px 20px;
+  }
+  header .wrap { max-width: 760px; margin: 0 auto; }
+  header h1 { margin: 0 0 6px; font-size: 26px; }
+  header p { margin: 0; opacity: .85; font-size: 14px; }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 34px 0 10px;
+    color: var(--purple);
+  }
+  h2:first-of-type { margin-top: 0; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  .callout {
+    background: #fff;
+    border-left: 4px solid var(--purple);
+    padding: 14px 18px;
+    margin: 0 0 24px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 20px;
+    font-size: 14px;
+    background: #fff;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { background: #EFE4EE; font-weight: 600; }
+  code {
+    background: #EFE4EE;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 13px;
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+    padding-top: 16px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  a { color: var(--purple); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Privacy Policy — Route Planner</h1>
+    <p>Last updated 18 December 2026</p>
+  </div>
+</header>
+
+<main>
+
+  <div class="callout">
+    <strong>The short version.</strong> Your delivery data stays on your phone. There is
+    no account, no GnomeWorx server, and we never receive your stops, customer names,
+    phone numbers or addresses. The only information that leaves the device is what is
+    needed to look up an address or fetch a map tile while you are using the app.
+  </div>
+
+  <p>Route Planner is a delivery route planning app published by GnomeWorx. This policy
+  describes the app as built and shipped, not a generic template.</p>
+
+  <h2>What the app stores on your device</h2>
+  <p>Kept in an encrypted database on the phone, readable only by the app:</p>
+  <ul>
+    <li>Delivery stops you add: name, house number or street, postcode, coordinates and
+        any notes</li>
+    <li>Bookings: the same fields, plus time slots</li>
+    <li>Run history: which stops were visited, and when</li>
+    <li>Your depot or store location, if you set one</li>
+  </ul>
+  <p>This data is not transmitted to GnomeWorx. It is removed when you clear history in
+  the app, or uninstall the app.</p>
+
+  <h2>What is sent off the device, and to whom</h2>
+  <p>The app contacts the services below only while they are needed. Each receives the
+  minimum required to answer the request.</p>
+
+  <table>
+    <thead>
+      <tr><th>Service</th><th>What is sent</th><th>Why</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>postcodes.io</td>
+        <td>A postcode you type</td>
+        <td>Convert a postcode to coordinates</td>
+      </tr>
+      <tr>
+        <td>Nominatim (OpenStreetMap Foundation)</td>
+        <td>An address fragment you type</td>
+        <td>Turn an address into coordinates</td>
+      </tr>
+      <tr>
+        <td>OSRM (router.project-osrm.org)</td>
+        <td>Coordinates of your stops</td>
+        <td>Calculate road distances and travel times</td>
+      </tr>
+      <tr>
+        <td>OS Data Hub (Ordnance Survey)</td>
+        <td>An address fragment you type</td>
+        <td>UK address lookup</td>
+      </tr>
+      <tr>
+        <td>OpenFreeMap</td>
+        <td>Map tile requests</td>
+        <td>Draw the map</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>These are third-party services with their own privacy policies, which we do not
+  control. Requests are ordinary HTTPS web requests. They carry no account identifier,
+  no device identifier we add, and no advertising identifier.</p>
+
+  <p>When you export a run as GPX, a run sheet or a CSV, the app hands the file to your
+  phone's share sheet. Where it goes from there is your choice.</p>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>No account, sign-in or profile</li>
+    <li>No analytics or crash reporting SDK</li>
+    <li>No advertising, and no advertising identifier</li>
+    <li>No selling or sharing of personal data — we hold none to sell</li>
+    <li>No background location collection. Location is read only while navigation is
+        running, and stops when you end the run</li>
+  </ul>
+
+  <h2>Permissions the app asks for</h2>
+  <ul>
+    <li><strong>Location</strong> — to show your position on the map, navigate, and
+        detect arrival at a stop. Foreground only.</li>
+    <li><strong>Notifications</strong> — to show navigation guidance.</li>
+    <li><strong>Internet</strong> — for the address lookups and map tiles above.</li>
+  </ul>
+  <p>The app asks for nothing else. It does not read your contacts, photos or files.</p>
+
+  <h2>Children</h2>
+  <p>The app is a business tool for delivery drivers and is not directed at children.</p>
+
+  <h2>Your rights</h2>
+  <p>Because the delivery data never leaves your phone and we hold no copy, the way to
+  exercise access, correction or deletion is inside the app: view the stop or booking,
+  edit it, or clear the history. Uninstalling the app removes everything it stored.</p>
+  <p>If you are in the UK or EU you also have the right to complain to your data
+  protection regulator. In the UK that is the Information Commissioner's Office
+  (ico.org.uk).</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the date at the top changes and the new version appears at
+  the same address.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:allapolloxiii@gmail.com">allapolloxiii@gmail.com</a></p>
+
+  <footer>
+    Route Planner — published by GnomeWorx. Application ID
+    <code>uk.gnomeworx.routeplanner</code>.
+  </footer>
+
+</main>
+</body>
+</html>
